@@ -54,11 +54,11 @@ namespace ConsoleApp1
 			SeleniumGetTest.RadioBoxTest(driver, "Id", "Gender");
 
 			//mobile number
-			seleniumTest.EnterText(driver, "mobile", "9027652516", "Id");
+			seleniumTest.EnterText(driver, "mobile", "0000000000", "Id");
 			SeleniumGetTest.TestText(driver, "mobile", "Id", "Moblie Number");
 
 			//email
-			seleniumTest.EnterText(driver, "email", "rbtunes02@gmail.com", "Id");
+			seleniumTest.EnterText(driver, "email", "test@example.com", "Id");
 			SeleniumGetTest.TestText(driver, "email", "Id", "Email Address");
 
 			//state
